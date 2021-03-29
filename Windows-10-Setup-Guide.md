@@ -48,5 +48,49 @@ PS F:\sf_nnue_trainer> ./venv/scripts/activate
 (venv) PS F:\sf_nnue_trainer> pip install plotly
 (venv) PS F:\sf_nnue_trainer> pip install sklearn
 (venv) PS F:\sf_nnue_trainer> git clone https://github.com/fsmosca/Mabigat.git
-(venv) PS F:\sf_nnue_trainer>
+(venv) PS F:\sf_nnue_trainer> dir
+
+
+    Directory: F:\sf_nnue_trainer
+
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+d-----        29/03/2021  11:48 am                Mabigat
+d-----        29/03/2021  11:42 am                venv
+
+
+(venv) PS F:\sf_nnue_trainer> cd Mabigat
+(venv) PS F:\sf_nnue_trainer\Mabigat> dir
+
+
+    Directory: F:\sf_nnue_trainer\Mabigat
+
+
+Mode                 LastWriteTime         Length Name
+----                 -------------         ------ ----
+d-----        29/03/2021  11:48 am                book
+d-----        29/03/2021  11:48 am                cutechess
+d-----        29/03/2021  11:48 am                docs
+d-----        29/03/2021  11:48 am                engine
+d-----        29/03/2021  11:48 am                ini
+-a----        29/03/2021  11:48 am           2040 .gitignore
+-a----        29/03/2021  11:48 am          35823 LICENSE
+-a----        29/03/2021  11:48 am          45051 mabigat.py
+-a----        29/03/2021  11:48 am           2049 match.py
+-a----        29/03/2021  11:48 am          35452 README.md
+
+
+(venv) PS F:\sf_nnue_trainer\Mabigat> python mabigat.py --help
+usage: mabigat v0.1.0 [-h] --ini-file INI_FILE
+
+Mabigat NNUE net hyperparameter optimizer
+
+optional arguments:
+  -h, --help           show this help message and exit
+  --ini-file INI_FILE  The path/file or file of initialization file. Example:
+                       python mabigat.py --ini-file ./ini/example.ini
+
+mabigat v0.1.0
+(venv) PS F:\sf_nnue_trainer\Mabigat>
 ```
