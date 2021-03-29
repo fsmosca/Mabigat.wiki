@@ -33,3 +33,20 @@
           * You can now use mabigat.py  
             * python mabigat.py --help or  
             * python mabigat.py --ini-file ./ini/example.ini
+
+### Console log
+```
+PS F:\> mkdir sf_nnue_trainer
+PS F:\> cd sf_nnue_trainer
+PS F:\sf_nnue_trainer> python --version
+Python 3.9.1
+PS F:\sf_nnue_trainer> python -m venv venv
+PS F:\sf_nnue_trainer> ./venv/scripts/activate
+(venv) PS F:\sf_nnue_trainer> pip install optuna
+(venv) PS F:\sf_nnue_trainer> pip install pandas
+(venv) PS F:\sf_nnue_trainer> pip install optuna-dashboard
+(venv) PS F:\sf_nnue_trainer> pip install plotly
+(venv) PS F:\sf_nnue_trainer> pip install sklearn
+(venv) PS F:\sf_nnue_trainer> git clone https://github.com/fsmosca/Mabigat.git
+(venv) PS F:\sf_nnue_trainer>
+```
